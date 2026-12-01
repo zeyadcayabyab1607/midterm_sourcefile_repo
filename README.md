@@ -14,6 +14,7 @@ Repository Contents
 - Lesson 1 – JavaScript Examples
 - Lesson 2 – Student Grade Analyzer
 - Lesson 3 – Student Score Array Analyzer
+- Stack_Simulator
 
 
 This is my feature-demo branch modification
